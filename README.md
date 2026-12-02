@@ -1,95 +1,77 @@
-<div align="center">
-
-# abi alif / zidduh
-
-### From pixels to things you can hold.
-
-CSE student · Maker · Trivandrum, India
-
-I build software, tinker with hardware, and care about how the finished thing feels.
-
-[Projects](https://github.com/zidduhhere?tab=repositories) · [Email](mailto:abialifhere@gmail.com) · [X](https://x.com/abialif__)
-
-<br>
-
-<img src="https://img.shields.io/badge/10%2B-products-18181b?style=for-the-badge" alt="10+ products" />
-<img src="https://img.shields.io/badge/20%2B-websites-18181b?style=for-the-badge" alt="20+ websites" />
-<img src="https://img.shields.io/badge/12%2B-hackathons-18181b?style=for-the-badge" alt="12+ hackathons" />
-
-</div>
-
-<br>
-
-## / about
-
-Came for `git clone`, stayed for `git commit`. Now building things of my own.
-
-I like projects that cross boundaries: a thoughtful interface, something
-running close to the hardware, or an idea that becomes a product people use.
-
-More than a dozen hackathons later, deadlines still have a suspiciously
-positive effect on my productivity.
-
-> A maker who hates being trapped in a vibe coder's body.
-
-<br>
-
-## / selected work
+<h2>/ selected work</h2>
 
 <table>
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <br>
+      <a href="https://github.com/zidduhhere/moub-web">
+        <img
+          src="https://raw.githubusercontent.com/zidduhhere/moub-web/HEAD/src/app/icon.png"
+          width="88"
+          height="88"
+          alt="moub logo"
+        />
+      </a>
 
-### moub
-**market out your brand**
+      <h2>
+        <a href="https://github.com/zidduhhere/moub-web">moub ↗</a>
+      </h2>
 
-A voice-first marketing workspace for small businesses.
-From a spoken idea to a brand kit, posters, and videos.
+      <strong>market out your brand</strong>
 
-**TypeScript · AI agents · Voice**
+      <p>
+        A creative team for a business of one.<br>
+        Speak an idea. Build a brand.<br>
+        Create something worth putting out.
+      </p>
 
-[Explore moub ↗](https://github.com/zidduhhere/moub-web)
+      <br>
 
-</td>
-<td width="50%" valign="top">
+      <img
+          src="https://img.shields.io/badge/VOICE_FIRST-c4b5fd?style=flat-square&labelColor=18181b"
+          alt="Voice first"
+      />
+      <img
+          src="https://img.shields.io/badge/AI_AGENTS-c4b5fd?style=flat-square&labelColor=18181b"
+          alt="AI agents"
+      />
 
-### POS-120 driver
-**making hardware cooperate**
+      <br><br>
+      <sub>TypeScript · Branding · Creative tools</sub>
+      <br><br><br>
+    </td>
 
-A macOS thermal-printer driver and print pipeline.
-Because sometimes getting something to print becomes a project of its own.
+    <td width="50%" align="center" valign="top">
+      <br>
 
-**C · Swift · CUPS**
+      <h1>🖨️</h1>
 
-[Explore the driver ↗](https://github.com/zidduhhere/pos120-driver)
+      <h2>
+        <a href="https://github.com/zidduhhere/pos120-driver">POS-120 ↗</a>
+      </h2>
 
-</td>
-</tr>
+      <strong>making hardware cooperate</strong>
+
+      <p>
+        A thermal printer. A Mac. A missing driver.<br>
+        Built the bridge between them,<br>
+        from print dialog to paper.
+      </p>
+
+      <br>
+
+      <img
+          src="https://img.shields.io/badge/MACOS-86efac?style=flat-square&labelColor=18181b"
+          alt="macOS"
+      />
+      <img
+          src="https://img.shields.io/badge/HARDWARE-86efac?style=flat-square&labelColor=18181b"
+          alt="Hardware"
+      />
+
+      <br><br>
+      <sub>C · Swift · CUPS · Bluetooth</sub>
+      <br><br><br>
+    </td>
+  </tr>
 </table>
-
-<br>
-
-## / toolbox
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,swift,python,c,cpp,dart,flutter,git&theme=dark" alt="TypeScript, Swift, Python, C, C++, Dart, Flutter, Git" />
-
-</div>
-
-<br>
-
-## / currently curious about
-
-- Machine learning, neural networks, and what happens beneath the abstraction.
-- Embedded systems and the bridge between software and physical things.
-- Native apps with interactions worth paying attention to.
-- Building and shipping products with an identity of their own.
-
-<br>
-
----
-
-<div align="center">
-<sub>Getting it to work is satisfying. Getting it into someone's hands is better.</sub>
-</div>
