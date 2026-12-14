@@ -1,105 +1,51 @@
-<div align="center">
-  <h1>abi alif / zidduh</h1>
-  <h3>From pixels to things you can hold.</h3>
-  <p>CSE student · Maker · Trivandrum, India</p>
-  <p>I build software, tinker with hardware, and care about how the finished thing feels.</p>
-  <p>
-    <a href="https://github.com/zidduhhere?tab=repositories">Projects</a>
-    &nbsp;·&nbsp;
-    <a href="mailto:abialifhere@gmail.com">Email</a>
-    &nbsp;·&nbsp;
-    <a href="https://x.com/abialif__">X</a>
-  </p>
-  <br>
-  <img src="https://img.shields.io/badge/10%2B-products-18181b?style=for-the-badge" alt="10+ products">
-  <img src="https://img.shields.io/badge/20%2B-websites-18181b?style=for-the-badge" alt="20+ websites">
-  <img src="https://img.shields.io/badge/12%2B-hackathons-18181b?style=for-the-badge" alt="12+ hackathons">
-</div>
+# Abi Alif
 
-<br>
+Computer Science student at ACE College of Engineering, Thiruvananthapuram, and Campus Lead of its TinkerHub chapter. I build products end to end, from the database schema to the screen, and I care about how the finished thing feels in someone's hands.
 
-<h2>/ about</h2>
+The work I keep coming back to runs close to the machine: on-device models, a printer driver that should not have worked, an app that keeps going when the network does not.
 
-<p>
-  Came for <code>git clone</code>, stayed for <code>git commit</code>.
-  Now building things of my own.
-</p>
+## Selected work
 
-<p>
-  I like projects that cross boundaries: a thoughtful interface, something
-  running close to the hardware, or an idea that becomes a product people use.
-</p>
+**[moub](https://github.com/zidduhhere/moub-web)** - market out your brand
+A marketing workspace for a business of one. Describe your brand out loud, in Malayalam or English, and a team of AI agents builds the brand kit, then turns approved briefs into posters, social posts, campaign plans and short videos. Nothing is generated until you approve the plan.
+`TypeScript` `Next.js` `SwiftUI` `OpenRouter` `Sarvam AI` `Google Veo`
 
-<p>
-  More than a dozen hackathons later, deadlines still have a suspiciously
-  positive effect on my productivity.
-</p>
+**[LocalGuard](https://github.com/zidduhhere/localguard)** - on-device deepfake detection
+Checks live calls, screen shares and video files on your own machine, with nothing uploaded. A fast detection model flags suspicious moments as they happen, then an investigator layer takes a closer look and explains its verdict in plain language.
+`Python` `PyTorch` `FastAPI` `Tauri`
 
-<blockquote>
-  A maker who hates being trapped in a vibe coder's body.
-</blockquote>
+**[NSS Portal](https://github.com/zidduhhere/nss-project)** - the National Service Scheme portal for my college
+Volunteers, units and their records in one place, with the paperwork that used to live in registers. Live at [nss-app-tawny.vercel.app](https://nss-app-tawny.vercel.app/).
+`React` `TypeScript` `Supabase`
 
-<br>
+**[POS-120](https://github.com/zidduhhere/pos120-driver)** - making a thermal printer work on macOS
+A receipt printer with no Mac driver. A CUPS raster filter in C, a generated PPD and a Swift Bluetooth sender, so an ordinary print dialog ends in paper.
+`C` `Swift` `CUPS` `ESC/POS`
 
-<h2>/ selected work</h2>
+**[VitalLink](https://github.com/zidduhhere/vitl)** - medical telemetry over a hostile network
+Built for field health workers on links with heavy packet loss and almost no bandwidth. A custom UDP protocol with selective-repeat ARQ that prefers fresh vitals over complete ones, and still guarantees the rest.
+`Go`
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<br>
-<a href="https://github.com/zidduhhere/moub-web">
-<img src="https://raw.githubusercontent.com/zidduhhere/moub-web/main/src/app/icon.png" width="80" height="80" alt="moub logo">
-</a>
-<h2><a href="https://github.com/zidduhhere/moub-web">moub ↗</a></h2>
-<p><strong>market out your brand</strong></p>
-<p>A creative team for a business of one.<br>Turn a spoken idea into a brand kit,<br>posters, and videos.</p>
-<p><sub>TypeScript · AI agents · Voice</sub></p>
-<br>
-</td>
-<td width="50%" align="center" valign="top">
-<br>
-<h1>🖨️</h1>
-<h2><a href="https://github.com/zidduhhere/pos120-driver">POS-120 ↗</a></h2>
-<p><strong>making hardware cooperate</strong></p>
-<p>A thermal printer. A Mac. A missing driver.<br>A print pipeline connecting<br>the print dialog to paper.</p>
-<p><sub>C · Swift · CUPS · Bluetooth</sub></p>
-<br>
-</td>
-</tr>
-</table>
+**TablePass** - one QR, every meal
+QR meal check-in for multi-day events. Staff scan an attendee's ID and know in a second whether they get the meal, so nobody is served twice, even with no internet. No public repo yet.
 
-<br>
+**Afterseeds** - a diary you plant
+An iPhone journal where a sound, a photo or a short clip from a walk grows into a hand-drawn tree in a garden you can walk back through. It runs entirely on device: Apple's on-device models suggest what to notice, Face ID keeps it private, and there are no accounts and no servers. Top 10 at the Layover Hackathon.
 
-<h2>/ toolbox</h2>
+**Turf** - run to claim your ground
+A running app that turns every run into a game: the ground you cover becomes your territory on a map, and you watch it grow.
 
-<div align="center">
-  <br>
-  <img src="https://skillicons.dev/icons?i=ts,swift,python,c,cpp,dart,flutter,git&theme=dark" alt="TypeScript, Swift, Python, C, C++, Dart, Flutter, and Git">
-  <br><br>
-</div>
+## Open source
 
-<p align="center">
-  I move between interfaces, application logic, and hardware.<br>
-  The problem usually decides the tools.
-</p>
+Two pull requests merged into TinkerHub's [TinkerSpace Digital](https://github.com/tinkerhub/tinkerspace_digital) site: a styling and layout pass across the pages, and a fix to the dev script in `package.json`.
 
-<br>
+## Stack
 
-<h2>/ currently curious about</h2>
+Languages: TypeScript, JavaScript, Python, Swift, Dart, Go, Rust, C, SQL
+Web and mobile: React, Next.js, Node, FastAPI, SwiftUI, Flutter, Tauri, Tailwind CSS, GSAP
+AI: multi-agent systems, LLM APIs (OpenRouter, OpenAI, Gemini, Anthropic), on-device models, PyTorch, speech AI
+Data and tools: PostgreSQL, Supabase, SQLite, Firebase, Auth0, Docker, Git, Vercel
 
-<ul>
-  <li>Machine learning, neural networks, and what happens beneath the abstraction.</li>
-  <li>Embedded systems and the bridge between software and physical things.</li>
-  <li>Native apps with interactions worth paying attention to.</li>
-  <li>Building and shipping products with an identity of their own.</li>
-</ul>
+## Elsewhere
 
-<br>
-
-<hr>
-
-<div align="center">
-  <br>
-  <sub>Getting it to work is satisfying. Getting it into someone's hands is better.</sub>
-  <br><br>
-</div>
+[ziid.me](https://ziid.me) · hello@ziid.me · [LinkedIn](https://www.linkedin.com/in/abi-alif-here) · [X](https://x.com/abialif__)
